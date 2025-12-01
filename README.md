@@ -36,7 +36,7 @@ To run the project locally:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/productivity-manager.git
+   git clone https://github.com/Rishitha110506/productivity-manager.git
    ```
 2. Open `index.html` in any modern browser.
 
@@ -48,11 +48,6 @@ No dependencies or server setup required.
 - Theme customization  
 - Mobile-first design improvements  
 
-## 👨‍💻 Contributing
-
-Pull requests are welcome. For major changes, please open an issue first.
-
 ---
 
-**Amrita License**  
-© 2025 Parameshwar Reddy
+
